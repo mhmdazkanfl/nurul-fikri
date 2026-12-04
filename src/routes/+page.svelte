@@ -66,6 +66,7 @@
 				src="#lib/assets/figma/classroom-background.png?w=1280;1440;1536;1907"
 				sizes="(min-width: 48rem) max(79.5625rem, 100vw), 90rem"
 				alt=""
+				fetchpriority="high"
 			/>
 		</div>
 		<div
