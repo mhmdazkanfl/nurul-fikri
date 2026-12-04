@@ -1,0 +1,11 @@
+{
+	"language_servers": ["!oxfmt", "!oxlint", "..."],
+	"languages": {
+		"TypeScript": {
+			"language_servers": ["!vtsls", "typescript-language-server", "!oxfmt", "!oxlint", "..."]
+		},
+		"JavaScript": {
+			"language_servers": ["!vtsls", "typescript-language-server", "!oxfmt", "!oxlint", "..."]
+		}
+	}
+}
