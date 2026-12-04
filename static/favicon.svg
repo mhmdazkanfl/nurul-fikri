@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">Bimbel Nurul Fikri logo</title>
+  <g id="logo" fill="#0e3193" transform="translate(18.425 7.9)">
+    <ellipse cx="61.55" cy="20.72" rx="19.31" ry="18.52"/>
+    <path d="M2.1 73.75 35 40.2V88.65L38 92V40.25H84.5V92L87.5 88.45V40.45L102.25 55.7V92.55L89.25 105.75H33.5L21 92.15V70.65L18 73.55V90.4Z"/>
+    <path d="M104.5 57.9 121.05 73.85 104.5 90.45Z"/>
+    <path d="M33.75 108H51V132.75L52.5 132V108H60.5V142H43V117H41.5V142H33.75Z"/>
+    <path d="M62.25 108H89V116.75H71V118.25H89V127H71V142H62.25Z"/>
+    <path d="M72.5 128.5H89V142H72.5Z"/>
+  </g>
+</svg>
