@@ -1,2 +1,158 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
+
+@font-face {
+	font-family: Rubik;
+	src: url('/fonts/rubik-latin.woff2') format('woff2');
+	font-style: normal;
+	font-weight: 400 700;
+	font-display: swap;
+}
+
+@theme {
+	/* Nurul Fikri variables from the Figma UI foundation and web mockups. */
+	--font-nf-body: Rubik, sans-serif;
+	--font-nf-heading: Rubik, sans-serif;
+	--background-image-nf-footer-pattern: url('../lib/assets/figma/footer-pattern.png');
+	--container-nf-page: 79rem;
+
+	--color-nf-text-primary: #0a1428;
+	--color-nf-text-secondary: #344a64;
+	--color-nf-text-muted: #496079;
+	--color-nf-text-link: #0e3193;
+	--color-nf-text-on-hero: #ffffff;
+	--color-nf-brand-highlight: #02a9f7;
+	--color-nf-brand-on-highlight: #0a1428;
+	--color-nf-surface-default: #ffffff;
+	--color-nf-surface-hero: #0e3193;
+	--color-nf-surface-hero-context: #f0faff;
+	--color-nf-surface-brand-subtle: #ecf2ff;
+	--color-nf-border-subtle: #d2dde9;
+	--color-nf-border-focus: #2246a8;
+	--color-nf-navy-500: #365dc0;
+	--color-nf-sky-100: #d9f3ff;
+	--color-nf-sky-300: #79d4ff;
+	--color-nf-leaf-100: #edfae9;
+	--color-nf-gold-100: #fff5d0;
+
+	--text-nf-display-compact: 2.5rem;
+	--text-nf-display-compact--line-height: 1.2;
+	--text-nf-display-compact--letter-spacing: -0.025em;
+	--text-nf-display-compact--font-weight: 700;
+
+	--text-nf-display-large: 3.5rem;
+	--text-nf-display-large--line-height: calc(8 / 7);
+	--text-nf-display-large--letter-spacing: calc(-1em / 28);
+	--text-nf-display-large--font-weight: 700;
+
+	--text-nf-heading-1: 2.25rem;
+	--text-nf-heading-1--line-height: calc(11 / 9);
+	--text-nf-heading-1--letter-spacing: calc(-0.7em / 36);
+	--text-nf-heading-1--font-weight: 700;
+
+	--text-nf-heading-2: 1.75rem;
+	--text-nf-heading-2--line-height: calc(9 / 7);
+	--text-nf-heading-2--letter-spacing: calc(-1em / 70);
+	--text-nf-heading-2--font-weight: 600;
+
+	--text-nf-heading-3: 1.375rem;
+	--text-nf-heading-3--line-height: calc(14 / 11);
+	--text-nf-heading-3--letter-spacing: 0;
+	--text-nf-heading-3--font-weight: 500;
+
+	--text-nf-heading-4: 1.125rem;
+	--text-nf-heading-4--line-height: calc(13 / 9);
+	--text-nf-heading-4--letter-spacing: 0;
+	--text-nf-heading-4--font-weight: 500;
+
+	--text-nf-body-default: 1rem;
+	--text-nf-body-default--line-height: 1.5;
+	--text-nf-body-default--letter-spacing: 0;
+	--text-nf-body-default--font-weight: 400;
+
+	--text-nf-body-large: 1.125rem;
+	--text-nf-body-large--line-height: calc(14 / 9);
+	--text-nf-body-large--letter-spacing: 0;
+	--text-nf-body-large--font-weight: 400;
+
+	--text-nf-body-small: 0.875rem;
+	--text-nf-body-small--line-height: calc(10 / 7);
+	--text-nf-body-small--letter-spacing: 0;
+	--text-nf-body-small--font-weight: 400;
+
+	--text-nf-caption-default: 0.75rem;
+	--text-nf-caption-default--line-height: calc(4 / 3);
+	--text-nf-caption-default--letter-spacing: 0;
+	--text-nf-caption-default--font-weight: 400;
+
+	--text-nf-label-default: 0.875rem;
+	--text-nf-label-default--line-height: calc(10 / 7);
+	--text-nf-label-default--letter-spacing: calc(1em / 140);
+	--text-nf-label-default--font-weight: 700;
+
+	--text-nf-label-small: 0.75rem;
+	--text-nf-label-small--line-height: calc(4 / 3);
+	--text-nf-label-small--letter-spacing: calc(1em / 48);
+	--text-nf-label-small--font-weight: 700;
+
+	--spacing-nf-gap-default: 1rem;
+	--spacing-nf-gap-group: 1.5rem;
+	--spacing-nf-gap-tight: 0.5rem;
+	--spacing-nf-space-32: 2rem;
+	--spacing-nf-margin-section-desktop: 3rem;
+	--spacing-nf-margin-section-mobile: 2rem;
+	--spacing-nf-margin-page-desktop: 5.5rem;
+	--spacing-nf-margin-page-mobile: 1.25rem;
+	--spacing-nf-padding-card-desktop: 1.5rem;
+	--spacing-nf-padding-card-mobile: 0.75rem;
+	--spacing-nf-padding-control-block: 0.75rem;
+	--spacing-nf-padding-control-inline: 1rem;
+	--spacing-nf-padding-header-desktop: 1.25rem;
+	--spacing-nf-padding-header-mobile: 0.75rem;
+	--spacing-nf-padding-panel-desktop: 2rem;
+	--spacing-nf-padding-panel-mobile: 1.25rem;
+	--spacing-nf-padding-section-desktop: 3rem;
+	--spacing-nf-padding-section-mobile: 2rem;
+	--spacing-nf-target-min: 2.75rem;
+	--nf-focus-width: 2px;
+	--nf-focus-offset: 2px;
+
+	--radius-nf-sm: 0.5rem;
+	--radius-nf-md: 0.75rem;
+	--radius-nf-lg: 1rem;
+	--radius-nf-xl: 1.5rem;
+}
+
+@layer base {
+	a {
+		@apply focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-current;
+	}
+}
+
+@utility page-width {
+	@apply mx-auto w-[calc(100%-var(--spacing-nf-margin-page-mobile)*2)] max-w-nf-page wrap-anywhere md:w-[calc(100%-clamp(1.5rem,6.111vw,var(--spacing-nf-margin-page-desktop))*2)];
+}
+
+@utility content-stack {
+	@apply page-width grid gap-nf-margin-section-mobile py-nf-padding-section-mobile md:gap-nf-margin-section-desktop md:py-nf-padding-section-desktop;
+}
+
+@utility copy-stack {
+	@apply grid content-center justify-items-start gap-nf-gap-default;
+}
+
+@utility page-title {
+	@apply font-nf-heading text-nf-display-compact md:text-nf-display-large;
+}
+
+@utility section-title {
+	@apply font-nf-heading text-nf-heading-2 md:text-nf-heading-1;
+}
+
+@utility card-title {
+	@apply font-nf-heading text-nf-heading-3 md:text-nf-heading-2;
+}
+
+@utility lead {
+	@apply text-nf-body-default md:text-nf-body-large;
+}

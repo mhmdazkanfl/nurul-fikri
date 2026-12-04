@@ -1,11 +1,35 @@
 {
-	"language_servers": ["!oxfmt", "!oxlint", "..."],
+	"language_servers": ["!oxfmt", "!oxlint", "!typescript-ls", "..."],
 	"languages": {
 		"TypeScript": {
-			"language_servers": ["!vtsls", "typescript-language-server", "!oxfmt", "!oxlint", "..."]
+			"language_servers": [
+				"!vtsls",
+				"typescript-language-server",
+				"!oxfmt",
+				"!oxlint",
+				"!typescript-ls",
+				"..."
+			]
 		},
 		"JavaScript": {
-			"language_servers": ["!vtsls", "typescript-language-server", "!oxfmt", "!oxlint", "..."]
+			"language_servers": [
+				"!vtsls",
+				"typescript-language-server",
+				"!oxfmt",
+				"!oxlint",
+				"!typescript-ls",
+				"..."
+			]
+		},
+		"Svelte": {
+			"language_servers": [
+				"!vtsls",
+				"typescript-language-server",
+				"!oxfmt",
+				"!oxlint",
+				"!typescript-ls",
+				"..."
+			]
 		}
 	}
 }
