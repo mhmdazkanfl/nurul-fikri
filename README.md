@@ -2,6 +2,8 @@
 
 Situs web responsif Bimbel Nurul Fikri yang memuat program bimbingan belajar, profil lembaga, dan informasi kontak.
 
+Link live: https://mhmdazkanfl.github.io/nurul-fikri/
+
 ## Teknologi
 
 SvelteKit 3 dengan Svelte 5, TypeScript, dan Tailwind CSS 4.
